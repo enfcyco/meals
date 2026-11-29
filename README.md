@@ -33,3 +33,4 @@ Review the generated images before publishing. The workflow does not overwrite e
 In the repository's **Settings → Pages**, set the build and deployment source
 to **GitHub Actions**. The workflow in `.github/workflows/pages.yml` then
 deploys the site when changes are pushed to `main` (or when run manually).
+
