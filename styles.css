@@ -253,6 +253,14 @@ h2 {
   vertical-align: middle;
 }
 
+.step-photo-icon {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  color: var(--muted);
+  vertical-align: -0.2em;
+}
+
 .step-photo:not([hidden]) {
   display: block;
   margin-top: 0.5rem;
