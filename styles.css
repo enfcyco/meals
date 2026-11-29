@@ -234,6 +234,9 @@ h2 {
 }
 
 .photo-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   padding: 0.6rem 0.9rem;
   border: 1px solid var(--green);
   border-radius: 0.25rem;
@@ -241,6 +244,13 @@ h2 {
   color: #fff;
   cursor: pointer;
   font: 700 0.85rem Arial, sans-serif;
+}
+
+.photo-toggle-icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: none;
 }
 
 .photo-toggle:hover {
