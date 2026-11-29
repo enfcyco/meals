@@ -120,6 +120,10 @@ h2 {
   font-size: 0.9rem;
 }
 
+.recipe-category + .recipe-category {
+  margin-top: 3.5rem;
+}
+
 .recipe-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
