@@ -50,7 +50,7 @@
     <section id="directions">
       <div class="section-heading directions-heading">
         <h2>Directions</h2>
-        <button class="photo-toggle" type="button" aria-expanded="false" hidden>Show photos</button>
+        <button class="photo-toggle" type="button" aria-expanded="false" hidden><svg class="photo-toggle-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7.5h3l1.5-2h7l1.5 2h3A1.5 1.5 0 0 1 21.5 9v9a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.25" stroke="currentColor" stroke-width="1.7"/></svg><span class="photo-toggle-label">Show photos</span></button>
       </div>
       <ol>
         <li>Warm the milk to 120–130°F. Mix the dough ingredients, adding the flour gradually to form a soft dough.
@@ -99,9 +99,10 @@
   </main>
   <script>
     const photoToggle = document.querySelector(".photo-toggle");
+    const photoToggleLabel = photoToggle?.querySelector(".photo-toggle-label");
     const stepPhotos = document.querySelectorAll(".step-photo");
 
-    if (photoToggle && stepPhotos.length) {
+    if (photoToggle && photoToggleLabel && stepPhotos.length) {
       stepPhotos.forEach((photo) => {
         photo.hidden = true;
       });
@@ -112,7 +113,7 @@
           photo.hidden = !showPhotos;
         });
         photoToggle.setAttribute("aria-expanded", String(showPhotos));
-        photoToggle.textContent = showPhotos ? "Hide photos" : "Show photos";
+        photoToggleLabel.textContent = showPhotos ? "Hide photos" : "Show photos";
       });
     }
   </script>
