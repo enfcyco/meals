@@ -14,6 +14,11 @@
 - Write directions in concise original phrasing rather than reproducing long source text verbatim.
 - Do not make unrelated list changes, such as adding a meal that is already listed. Do not add a scanner app or OCR tooling unless explicitly requested.
 
+## Recipe history
+- When a recipe is made, served, or otherwise discussed for future cooking, ask for the date it was made and any notes to remember. Do not assume or invent either value.
+- Record entries in `recipe-log.txt` using this format: `YYYY-MM-DD | Recipe Name | Notes`. If there are no notes, use `-`.
+- Append each new entry to `recipe-log.txt`; keep existing entries unchanged. The most recently made recipe should appear at the end of the log.
+
 ## Recipe photos
 - Keep optimized recipe photos in `images/<recipe-filename-without-extension>/`, for example `images/butter-chicken/` for `recipes/butter-chicken.html`. Preserve each source filename and use the `.jpeg` extension for the optimized output.
 - The `Optimize Recipe Images` GitHub Actions workflow accepts a recipe filename and comma-separated root-level `.jpg`/`.jpeg` filenames. It auto-orients each image, resizes it without upscaling so neither dimension exceeds 1920 pixels, saves it as JPEG at quality 85, removes the specified root-level originals, and commits the results to the branch selected when dispatching the workflow.
