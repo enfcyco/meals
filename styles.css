@@ -319,24 +319,6 @@ h2 {
   color: var(--muted);
 }
 
-.recipe-photo {
-  max-width: 32rem;
-  margin: 1.5rem 0;
-}
-
-.recipe-photo img {
-  display: block;
-  max-width: 100%;
-  max-height: 32rem;
-  border-radius: 0.25rem;
-}
-
-.recipe-photo figcaption {
-  margin-top: 0.35rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-
 @media (max-width: 700px) {
   .site-header {
     display: block;
