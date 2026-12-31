@@ -64,8 +64,7 @@ main {
   margin-bottom: 2.25rem;
 }
 
-.eyebrow,
-.recipe-number {
+.eyebrow {
   color: var(--accent);
   font-family: Arial, sans-serif;
   font-size: 0.72rem;
@@ -138,12 +137,11 @@ h2 {
   border: 1px solid var(--line);
   background: var(--card);
   text-decoration: none;
-  transition: border-color 150ms ease, transform 150ms ease;
+  transition: border-color 150ms ease;
 }
 
 .recipe-card:hover,
 .recipe-card:focus-visible {
-  transform: translateY(-3px);
   border-color: var(--green);
 }
 
