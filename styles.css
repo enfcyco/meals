@@ -133,7 +133,7 @@ h2 {
   display: flex;
   min-height: 15rem;
   flex-direction: column;
-  padding: 1.5rem;
+  padding: 1.25rem 1.5rem 1.5rem;
   border: 1px solid var(--line);
   background: var(--card);
   text-decoration: none;
@@ -146,7 +146,7 @@ h2 {
 }
 
 .recipe-card h3 {
-  margin-block: 0.85rem 0.45rem;
+  margin-block: 0 0.45rem;
   font-size: 1.45rem;
   font-weight: 400;
 }
