@@ -3,7 +3,7 @@
   --ink: #1c1917;
   --muted: #6b625b;
   --paper: #f7f5f0;
-  --card: #262422;
+  --card: #fffdfa;
   --green: #4a5d23;
   --line: #d8d1c8;
   --accent: #c84b31;
@@ -189,9 +189,9 @@ h2 {
   min-height: 16rem;
   flex-direction: column;
   padding: 1.5rem;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--line);
   background: var(--card);
-  color: var(--paper);
+  color: var(--ink);
   text-decoration: none;
 }
 
@@ -218,7 +218,7 @@ h2 {
 
 .recipe-card::before {
   margin-bottom: 1.4rem;
-  color: #ee947e;
+  color: #9d3621;
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -242,13 +242,13 @@ h2 {
 
 .recipe-card p {
   margin-bottom: 1.5rem;
-  color: #d0c8bf;
+  color: var(--muted);
   font-size: 0.95rem;
 }
 
 .recipe-link {
   margin-top: auto;
-  color: var(--paper);
+  color: var(--ink);
   font-size: 0.85rem;
   font-weight: 700;
 }
