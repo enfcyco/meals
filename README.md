@@ -4,6 +4,9 @@ A simple collection of meal ideas and family recipes. The plain-text lists
 (`meals.txt`, `sides.txt`, and `suggestions.txt`) are still here, and the static
 recipe site lives alongside them.
 
+The recipe home page groups dishes by category, with filters for quick browsing
+and a responsive editorial grid for featured recipes.
+
 ## View the recipe site
 
 After GitHub Pages is enabled for this repository, the site will be available at
@@ -17,7 +20,7 @@ After GitHub Pages is enabled for this repository, the site will be available at
 3. Add a link to the new page in the recipe cards in `index.html`.
 4. Commit the changes to `main`; the Pages workflow publishes the site.
 
-The site uses only HTML and CSS—no build tools or dependencies.
+The site uses static HTML, CSS, and JavaScript with no build tools or dependencies.
 
 ## Add a recipe photo
 

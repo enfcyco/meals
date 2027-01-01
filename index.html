@@ -20,17 +20,29 @@
 <body>
   <header class="site-header">
     <a class="site-name" href="index.html">Meals we love</a>
-    <p>A little recipe book, made at home.</p>
+    <p>From our kitchen, to yours.</p>
   </header>
 
   <main>
     <section class="intro">
+      <p class="eyebrow">A family recipe book</p>
       <h1>Good food, shared.</h1>
       <p>These are some of our favorite meals. Pick a recipe, make it your own, and come back for seconds.</p>
     </section>
 
+    <nav class="category-bar" aria-label="Filter recipes by category">
+      <div class="category-filters">
+        <button class="category-filter" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="category-filter" type="button" data-filter="appetizers" aria-pressed="false">Appetizers</button>
+        <button class="category-filter" type="button" data-filter="main-course" aria-pressed="false">Main Course</button>
+        <button class="category-filter" type="button" data-filter="desserts" aria-pressed="false">Desserts</button>
+        <button class="category-filter" type="button" data-filter="drinks" aria-pressed="false">Drinks</button>
+      </div>
+      <p class="recipe-count" aria-live="polite">A collection of family favorites</p>
+    </nav>
+
     <section aria-label="Recipe categories">
-      <section class="recipe-category" aria-labelledby="appetizers-heading">
+      <section class="recipe-category" data-category-section="appetizers" aria-labelledby="appetizers-heading">
         <div class="section-heading">
           <div>
             <h2 id="appetizers-heading">Appetizers</h2>
@@ -55,7 +67,7 @@
         </div>
       </section>
 
-      <section class="recipe-category" aria-labelledby="main-course-heading">
+      <section class="recipe-category" data-category-section="main-course" aria-labelledby="main-course-heading">
         <div class="section-heading">
           <div>
             <h2 id="main-course-heading">Main Course</h2>
@@ -67,7 +79,7 @@
             <p>Seasoned beef, warm tortillas, and all the toppings at the table.</p>
             <span class="recipe-link">Get the recipe <span aria-hidden="true">→</span></span>
           </a>
-          <a class="recipe-card" href="recipes/cast-iron-pan-pizza.html">
+          <a class="recipe-card recipe-card--feature" href="recipes/cast-iron-pan-pizza.html">
             <h3>Cast Iron Pan Pizza</h3>
             <p>Slow-risen dough, bright tomato sauce, and a crisp, cheesy skillet crust.</p>
             <span class="recipe-link">Get the recipe <span aria-hidden="true">→</span></span>
@@ -145,7 +157,7 @@
         </div>
       </section>
 
-      <section class="recipe-category" aria-labelledby="desserts-heading">
+      <section class="recipe-category" data-category-section="desserts" aria-labelledby="desserts-heading">
         <div class="section-heading">
           <div>
             <h2 id="desserts-heading">Desserts</h2>
@@ -162,7 +174,7 @@
             <p>Soft cinnamon rolls baked over buttery caramel, with our Blue Bonnet Lite variation.</p>
             <span class="recipe-link">Get the recipe <span aria-hidden="true">→</span></span>
           </a>
-          <a class="recipe-card" href="recipes/tres-leches-cake.html">
+          <a class="recipe-card recipe-card--feature" href="recipes/tres-leches-cake.html">
             <h3>Tres Leches Cake</h3>
             <p>Light sponge cake soaked in three milks and topped with whipped cream and cinnamon.</p>
             <span class="recipe-link">Get the recipe <span aria-hidden="true">→</span></span>
@@ -180,7 +192,7 @@
         </div>
       </section>
 
-      <section class="recipe-category" aria-labelledby="drinks-heading">
+      <section class="recipe-category" data-category-section="drinks" aria-labelledby="drinks-heading">
         <div class="section-heading">
           <div>
             <h2 id="drinks-heading">Drinks</h2>
@@ -205,5 +217,6 @@
   <footer class="site-footer">
     <p>Made for good meals and the people around the table.</p>
   </footer>
+  <script src="category-filter.js" defer></script>
 </body>
 </html>
